@@ -1,8 +1,15 @@
 import React from 'react'
+import Navbar from './components/Nav'
+import AllRoutes from './AllRoutes'
 
 const App = () => {
   return (
-    <div>App</div>
+    <div>
+       
+     
+       <Navbar />
+        <AllRoutes />
+    </div>
   )
 }
 

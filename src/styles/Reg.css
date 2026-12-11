@@ -1,0 +1,131 @@
+.register-container {
+    min-height: calc(100vh - 80px);
+    background: linear-gradient(135deg, #fff1f5, #fff5ed);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+.register-card {
+    background-color: white;
+    width: 100%;
+    max-width: 750px;
+    padding: 35px 40px;
+    border-radius: 12px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+    box-sizing: border-box;
+}
+
+.register-card h1 {
+    text-align: center;
+    color: #ff3f6c;
+    font-size: 30px;
+    margin: 0 0 10px;
+}
+
+.register-subtitle {
+    text-align: center;
+    color: #777;
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+.register-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.register-card .form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.register-card .form-group label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #282c3f;
+}
+
+.register-card .form-group input,
+.register-card .form-group select {
+    width: 100%;
+    height: 45px;
+    padding: 10px 12px;
+    border: 1px solid #d4d5d9;
+    border-radius: 5px;
+    outline: none;
+    font-size: 14px;
+    background-color: white;
+    box-sizing: border-box;
+    transition: 0.2s;
+}
+
+.register-card .form-group input:focus,
+.register-card .form-group select:focus {
+    border-color: #ff3f6c;
+    box-shadow: 0 0 4px rgba(255, 63, 108, 0.2);
+}
+
+.register-btn {
+    width: 100%;
+    padding: 15px;
+    margin-top: 25px;
+    background-color: #ff3f6c;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.register-btn:hover {
+    background-color: #e6325c;
+}
+
+.register-error {
+    color: #d32f2f;
+    background-color: #fff0f0;
+    padding: 10px;
+    border-radius: 5px;
+    font-size: 14px;
+    margin-top: 15px;
+}
+
+.login-link {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+    color: #535766;
+}
+
+.login-link a {
+    color: #ff3f6c;
+    font-weight: bold;
+    text-decoration: none;
+    margin-left: 5px;
+}
+
+.login-link a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+    .register-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .register-card {
+        padding: 25px 20px;
+    }
+
+    .register-card h1 {
+        font-size: 25px;
+    }
+}

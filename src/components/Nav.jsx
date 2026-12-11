@@ -1,29 +1,90 @@
+// import React from 'react'
+// import { Link } from 'react-router'
+// import "../styles/components/Nav.css"
+
+// const Nav = () => {
+//   return (
+//     <nav className="navbar">
+
+//       <div className="logo">
+//         <Link to="/">
+//           <img src="/myntra-logo.png" alt="Myntra" />
+//         </Link>
+//       </div>
+
+//       <div className="nav-links">
+//         <Link to="/men">MEN</Link>
+//         <Link to="/women">WOMEN</Link>
+//         <Link to="/kids">KIDS</Link>
+//         <Link to="/">HOME</Link>
+//         <Link to="/beauty">BEAUTY</Link>
+//         <Link to="/genz">GENZ</Link>
+//       </div>
+
+//       <div className="search-box">
+//         <span className="search-icon">🔍</span>
+//         <input
+//           type="text"
+//           placeholder="Search for products, brands and more"
+//         />
+//       </div>
+
+//       <div className="nav-actions">
+
+//         <Link to="/profile" className="action">
+//           <span>♙</span>
+//           <span>Profile</span>
+//         </Link>
+
+//         <Link to="/login" className="action">
+//           <span>🔑</span>
+//           <span>Login</span>
+//         </Link>
+
+//         <Link to="/register" className="action">
+//           <span>👤</span>
+//           <span>Register</span>
+//         </Link>
+
+//         <Link to="/bag" className="action">
+//           <span>🛍</span>
+//           <span>Bag</span>
+//         </Link>
+
+//       </div>
+
+//     </nav>
+//   )
+// }
+
+// export default Nav
+
+
 import React from 'react'
-import "../styles/nav.css"
+import { Link } from 'react-router'
+import "../styles/components/Nav.css"
 
 const Nav = () => {
   return (
-    <div>
-      <nav className="navbar">
+    <nav className="navbar">
 
       <div className="logo">
-        <img src="/myntra-logo.png" alt="Myntra" />
+        <Link to="/">
+          <img src="/myntra-logo.png" alt="Myntra" />
+        </Link>
       </div>
 
       <div className="nav-links">
-        <a href="#">MEN</a>
-        <a href="#">WOMEN</a>
-        <a href="#">KIDS</a>
-        <a href="#">HOME</a>
-        <a href="#">BEAUTY</a>
-        <a href="#">GENZ</a>
-        <a href="#">
-          STUDIO <sup>NEW</sup>
-        </a>
+        <Link to="/men">MEN</Link>
+        <Link to="/women">WOMEN</Link>
+        <Link to="/kids">KIDS</Link>
+        <Link to="/">HOME</Link>
+        <Link to="/beauty">BEAUTY</Link>
+        <Link to="/genz">GENZ</Link>
       </div>
 
       <div className="search-box">
-        <FiSearch className="search-icon" />
+        <span className="search-icon">🔍</span>
         <input
           type="text"
           placeholder="Search for products, brands and more"
@@ -32,26 +93,29 @@ const Nav = () => {
 
       <div className="nav-actions">
 
-        <div className="action">
-          <FiUser />
+        <Link to="/profile" className="action">
+          <span>♙</span>
           <span>Profile</span>
-        </div>
+        </Link>
 
-        <div className="action">
-          <FiHeart />
-          <span>Wishlist</span>
-        </div>
+        <Link to="/login" className="action">
+          <span>🔑</span>
+          <span>Login</span>
+        </Link>
 
-        <div className="action">
-          <FiShoppingBag />
+        <Link to="/register" className="action">
+          <span>👤</span>
+          <span>Register</span>
+        </Link>
+
+        <Link to="/cart" className="action">
+          <span>🛍</span>
           <span>Bag</span>
-        </div>
+        </Link>
 
       </div>
 
     </nav>
-        
-    </div>
   )
 }
 
